@@ -52,7 +52,7 @@ Research Interests
 * Change-point analysis (Anomaly detection)
 * Two/Multi-sample (A/B) tests, Association tests
 * Spatial clustering
-* Manufacturing, Social/Biomedical sciences
+* Manufacturing, Finance, Social/Biomedical sciences
 
 <br>
 
