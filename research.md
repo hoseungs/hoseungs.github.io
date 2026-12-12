@@ -6,7 +6,7 @@ title: Research
 <small>(*: equal contribution, &nbsp;  __: advisee)</small>
 <h5 style="margin-top:0; padding-top:0;">Preprints</h5>
 
-* [Nonparametric change-point detection for modern data: Representations and statistical guarantees](https://arxiv.org/pdf/2611.32158) \
+* [Nonparametric Change-Point Analysis: Representations, Calibration, and Localization](https://arxiv.org/pdf/2611.32158) \
   **Song, H.**
 
 * [Multiple change-point detection via bottom-up scanning](https://arxiv.org/pdf/2609.31116) \
