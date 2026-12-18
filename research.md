@@ -30,9 +30,9 @@ title: Research
   
 ##### Publications
 
-* [A robust, scalable K-statistic for quantifying immune cell clustering in spatial proteomics data](https://arxiv.org/pdf/2412.08498) \
+* [A robust, scalable K-statistic for quantifying immune cell clustering in spatial proteomics data](https://projecteuclid.org/journals/annals-of-applied-statistics/volume-20/issue-4/A-robust-scalable-K-statistic-for-quantifying-immune-cell-clustering/10.1214/26-AOAS2269.full) \
   Wrobel, J.\*, **Song, H.\*** (2026) \
-  <span style="color:grey"> The Annals of Applied Statistics
+  <span style="color:grey"> The Annals of Applied Statistics, 20(4):2904-2925
 
 * [A fast and effective kernel two-sample test for large-scale data](https://link.springer.com/article/10.1007/s11222-026-10969-8?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=nonoa_20260829&utm_content=10.1007/s11222-026-10969-8) \
   **Song, H.**, Chen, H. (2026) \
