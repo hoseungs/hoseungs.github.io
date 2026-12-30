@@ -6,6 +6,9 @@ title: Research
 <small>(*: equal contribution, &nbsp;  __: advisee)</small>
 <h5 style="margin-top:0; padding-top:0;">Preprints</h5>
 
+* [A multiscale test for spatial organization in multiplexed tissue images](https://arxiv.org/pdf/2612.45966) \
+  <u>Jung, S.</u>, **Song, H.**
+  
 * [Nonparametric Change-Point Analysis: Representations, Calibration, and Localization](https://arxiv.org/pdf/2611.32158) \
   **Song, H.**
 
