@@ -1,3 +1,35 @@
+{%- comment -%}
+  Keep old bookmarks working after the move to SDM at KAIST.
+  Unlisted pages, including the 404 page, retain their original layout.
+{%- endcomment -%}
+{%- assign destination = nil -%}
+{%- case page.url -%}
+  {%- when '/', '/index.html' -%}
+    {%- assign destination = 'https://sdm-kaist.github.io/' -%}
+  {%- when '/about.html' -%}
+    {%- assign destination = 'https://sdm-kaist.github.io/people.html' -%}
+  {%- when '/group.html' -%}
+    {%- assign destination = 'https://sdm-kaist.github.io/researchers.html' -%}
+  {%- when '/project.html' -%}
+    {%- assign destination = 'https://sdm-kaist.github.io/projects.html' -%}
+  {%- when '/research.html', '/teaching.html', '/software.html' -%}
+    {%- assign destination = 'https://sdm-kaist.github.io' | append: page.url -%}
+{%- endcase -%}
+{%- if destination -%}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="refresh" content="0; url={{ destination }}">
+    <link rel="canonical" href="{{ destination }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Statistical Decision Making Lab at KAIST</title>
+  </head>
+  <body>
+    <p>This page has moved to the <a href="{{ destination }}">Statistical Decision Making Lab at KAIST</a>.</p>
+  </body>
+</html>
+{%- else -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang | default: "en" }}">
 
@@ -18,3 +50,4 @@
   </body>
 
 </html>
+{%- endif %}
